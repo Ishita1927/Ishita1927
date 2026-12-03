@@ -34,7 +34,7 @@ Analyzed transactional data to track Revenue, Order Volume, Average Order Value 
 **[Customer Churn Analysis](https://github.com/Ishita1927/Customer-Churn-analysis)** · *Python (Pandas, Scikit-learn), Power BI* · Mar 2026
 Analyzed 3,300+ customer records to uncover drop-off patterns and trained a Decision Tree classifier (**91.6% accuracy**). Segmented high-risk cohorts to design targeted retention and re-engagement initiatives.
 
-**More:** [Portfolio Website](ishita-portfolio-azure.vercel.app) · [Java Core & DSA](https://github.com/Ishita1927/Java_Core_DSA) · [HelpDesk Management (ASP.NET Core)](https://github.com/Ishita1927/HelpDeskManagement)
+**More:** [Portfolio Website](https://github.com/Ishita1927/Ishita-portfolio) · [Java Core & DSA](https://github.com/Ishita1927/Java_Core_DSA) · [HelpDesk Management (ASP.NET Core)](https://github.com/Ishita1927/HelpDeskManagement)
 
 ---
 
